@@ -1,0 +1,123 @@
+{
+  "username": "Banzay0184",
+  "shortName": "SHAKHZOD",
+  "fullName": "Abidov Shakhzod",
+  "role": "Full-Stack & Desktop Engineer — CRM, POS, WMS & High-Impact Web Apps",
+  "location": "Bukhara, Uzbekistan",
+  "about": [
+    {
+      "message": "Building RedCRM — full-stack CRM with Django, React & Telegram automation",
+      "date": "today"
+    },
+    {
+      "message": "Crafting fast desktop WMS & POS suites with Tauri, Electron & React",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped animated Next.js web apps with GSAP, Framer Motion & Tailwind",
+      "date": "last month"
+    },
+    {
+      "message": "Started engineering production web, Python & business automation systems",
+      "date": "2021"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Electron", "icon": "electron" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "GSAP", "icon": "greensock" },
+    { "name": "Framer", "icon": "framer" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "RedCRM",
+      "url": "https://github.com/Banzay0184/RedCRM",
+      "description": "Full-stack CRM with Kanban pipelines, analytics & Telegram alerts.",
+      "language": "JavaScript",
+      "tags": ["React", "Django", "CRM"]
+    },
+    {
+      "name": "WMS-OMBOR-DESKTOP",
+      "url": "https://github.com/Banzay0184/WMS-OMBOR-DESKTOP",
+      "description": "Desktop warehouse system with barcode, face-ID & Excel/PDF reports.",
+      "language": "JavaScript",
+      "tags": ["Tauri", "React", "WMS"]
+    },
+    {
+      "name": "kovro-chistka",
+      "url": "https://github.com/Banzay0184/kovro-chistka",
+      "description": "High-converting service web app with GSAP & Framer Motion.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "GSAP", "Tailwind"]
+    },
+    {
+      "name": "POS-DESKTOP",
+      "url": "https://github.com/Banzay0184/POS-DESKTOP",
+      "description": "Cross-platform point-of-sale desktop suite for fast retail ops.",
+      "language": "TypeScript",
+      "tags": ["Electron", "React", "MUI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Telegram",
+      "handle": "@abidov_0184",
+      "url": "https://t.me/abidov_0184",
+      "icon": "telegram"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@shakhzod_abidov",
+      "url": "https://instagram.com/shakhzod_abidov",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "Banzay0184",
+      "url": "https://github.com/Banzay0184",
+      "icon": "github"
+    },
+    {
+      "label": "Projects",
+      "handle": "All Repos",
+      "url": "https://github.com/Banzay0184?tab=repositories",
+      "icon": "vercel"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F7FBF1",
+      "cardAlt": "#EFF7E4",
+      "border": "#D4E6BC",
+      "text": "#101B09",
+      "secondary": "#4E663D",
+      "accent": "#4D7C0F",
+      "accentBright": "#65A30D",
+      "squares": ["#E7F1D8", "#C6E896", "#95D23D", "#65A30D", "#365314"],
+      "portraitShades": ["#E7F1D8", "#CFE8AA", "#A8DA61", "#7FC027", "#5A9210", "#3D670B", "#1F3606"]
+    },
+    "dark": {
+      "card": "#0A0F07",
+      "cardAlt": "#111A0C",
+      "border": "#203017",
+      "text": "#F2FAE6",
+      "secondary": "#8EA97A",
+      "accent": "#A3E635",
+      "accentBright": "#D9F99D",
+      "squares": ["#162011", "#264711", "#4A8516", "#84CC16", "#BEF264"],
+      "portraitShades": ["#141E0F", "#213A11", "#356015", "#518E1A", "#77BC23", "#A3E635", "#D9F99D"]
+    }
+  }
+}

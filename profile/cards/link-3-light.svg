@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img" aria-label="Projects — All Repos">
+<title>Projects — All Repos</title>
+<style>
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAVQABAAAAAACiAAAAT2AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVF4AfBEICogchmkLIgABNgIkA0AEIAWEPgcgDAcbMQhRlFHOS8i+PrANmNaYvyEEi+DXHKozv0wXRcGrEqtu/f3Z4RhDEx4J/imd+f6u7LF2gwhd5uQAVzh9Jp3cHrch7JErIskOQ0fo+ffP9yb5gkPd+xCJL7/wxMle663T1JOpwqatCJN7iy3jMKEAMJNyQYGSMeAAZNEJB9XrfwB32HmQgFhSWvPcz3SRtoFXAo9GPhtFhUZSVAGNQqCsUgs/2OKA9g7s8IQOwO8RXmuAnl2zvhQCGgAABovIInKECE9DhABHBzNoM2YZHKCDAKAsAAGOXtbQiU+HejVVAn0AZc4HZpHqyYCpNIsAzE+2awWcmAIwEOJyir3zCgAu0AWVf/8nMP88DegCbeezEphe5iHQRStC5DBACwygB/rGNRmKBqybaIHWGNHLmDYswqgJABBgAaNA9WDOAOYzVysAugQgGtuySgm2hbW/vZUBDLJ0gVjYxCXlFFRQLzBMWe2Au+CQg3bbZZvH/RabE4DkKqsxQJuAu3zeHNAsgI4ADfZP6JELU5bABqrHgnJhw7Bx2Kmda9S4WaM2jVoNbN7Ar/TLXd5VLO3O7ym2Ouki46vSlDhJnDPWV5VUKDqHDFZ4u5Zg/tWVxaIyQ6nEskdde37CKhOIUxjqLklEVwoNUPStzsqlNYXlnA0jtZNpnRoGceIalha/jTjrPZWFA1LkC1pV6CM8avX4PgWWWJztKovq6yLcJSAeXqFxmN6sLsd6t5PNN7yvuhV2blS+WBQtkPxd23LKQdQZ4pMjoxkLxyQU5d4DcZczsfds2HMqnPdVZ4nPDDv7YNPbB0uZF59Ic6b2nhj9vNw06tBB2vNf4D7NiE/AE4QxJIgkB4gLO8cuSFUauUKlll5gAPkeRXn8oFJnyKLh68rceX5DcPqMCFdJpDgpOgOYYTE2P4SuYvygASAWrifpbt8KFImkJKa4piBxqQiKl310dz0JtkMRLi+kvAp5QU6J3p4tCKMuPkKEnPc7sYOgLOvYKoKkQo5INNsKHK/spxQEJn/zGWyPHqgmwQGWenWdZP46aVi55Fp4ZgPbsDCbF0IXMV4QlBiQBNElxAulILMUIXgRhk6pBOP5ABjwv3o3OzSitGkIe6wQfqDc8VvYItyuVYyM0I7eP/hPDHF4FXKkYiEiFVcV/ysor3myozPQa/AZ3KlCcNE3iRSERAxJGAJTRJb69b4A2tniS1aWvxa13ZZek0alC1pCa+aw9q7P+39zjfup19KJp9puT69FrzFEXDGQUZv0JH7LduuW71ZTE1fKrtrA9ovW2Tnb4qJtbtZKDL0X7UCWxhF0gOijyzZEgBkVrN/6PQr3T/iWs/Y9wKO7B7Ykqx7e/vxrrG2zyL6sm2sAEDxOerOIQL1zH2i4iia/Cl8A5sAD7JyaORDimnJZsPAnAeANApq4QI4jZNu+zGIATyUWBSFwhp8vvOigiTc04ibeMsFFfMAAKXyGdgy4LP0s0Qka0KolaMOgxhjcfeUmdAELlBVFlWhRogqy4tySstIyKDpJFExNVFZJnVFZSdkum6S0hoKoGpekmros9V0LOPZwsLHr6xYUNgulNcZLSgcj7b38o/Yei3FlFYfU5igcq4oVOBY4fsDJOsbssKgloZykeF0H0oBQRlmtlGqjzVOUijoJJqa0LBndELMnvu7dmD30ypyvaxMDl7dy4QCIyBMqb0ENAA==) format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAU4ABAAAAAACfQAAATfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVEwAfBEICogchlQLIgABNgIkA0AEIAWEJgcgDAcb8gdRlFHOF8i+PKCHGDxqL+JELCtRQ2RZVbKteFUez1dCZpbb9rc/B+c38fC1n1/n9stPJd2hASJFClEBwqp1H+ywWiShAI1AdAhuYEjP/0v7JAYlUogp+UGs5CYPG7Xyf6/9Nx04VwJuFJdeiUdRu515tkCiVDIKgLpGSIjI3/9MhWVz1kT7/793+m9tC3Bt8ciz6P/f2vjSuXAtCyjqZAFmURvHAhzTijqBZbW4DXEbVzwRCo2HEmgBkkqoCw1NoWgLgWyiAdD6jUojqFGDh0Agm20Kaebdtku+Qgo0AWR+Le1L70Mf6TraB9iWD48j4FgNJJoC9TB26wLAC6YqzL0Hn+DsHQtTQc//n5Nmp68wVaUQGhJGCtjMvEfPRgoQPr8cGOoKI1WohBQ9AIEEUU/vg7QPSH+AhAojkQVIUucAo/0zWd1UfFp6AYSYhIxCGOOk5SY8/KOxVCzk06HmMiHA4ucP6YIegKmAEUBsBOJ5oPVYZCgb0kMCEjUuSzSa7Wa3OXl87nSHd8Z2Ri8a0SpHy+G8J+86WL/npXf8E59MLH3lxvOpwU8+yTlV5cYVQ2fOI52bbXUH9PDx6+9nUXq+z6cG7a57bs3XdwY/FHq2KeWTTxTfp7RG2dME60FEEubdeyAyuVWOdm3wzm2wvtGlK8VqkiPLnoWkp2eRvbuyKHOHpnRK/3z9jXl5NweAUuirHXnMmshyJ5cnS0kbYqhftqdpiXndLqSeqjlfz+idpbsPrNuSTjGXELNRToO4uHj7GBrKjU7ilkfjdz+evfdxy/SdF+rTc7pOzL8806weHW1SPwWq/5UlqMygSMgi4lRZqWdvCf2DoL/RElD+oyyGMb0CqTT57i5yYNOobexIDLuPoA+wGFgKj6B0r2CfkO6JoHhkfYzk2DiXWoFPIfuR0/BKam4jybE+BhbCwxjNy9/Hp3nDGC4ONa4mYJhmrKPOseLrG/F1xnbREN1JoWykd/6C6BSOw6bV/V8LdlKwnA+BLRTt/KIWu3snuzgzNDZ0KQvm4SGU5hXsEbh4gXAJIbH5ezHCnYB7OXswAl4tYnu2n+XTuujAo/9ZDzQEst6TvAW3DqGJvM2EjwbJ22Swc8WC7kMtK8tWZB9iBe5K0WGNLXwZtY1I+ma2D2PRlVUZZgVduK5pFB/e2Pt/amHp9fDglgvCWleDRSZXhY3ElDOpI4s2Tl4fn5pPDQ30mXB1ao+3D21XaBPWGIhsq0XVQh4hql9dj7zuLVn82CMwPzT7zWnT3pydHkaarRp13YNIsKPiy2o4CGlZ7ezJyj+PNi//H7n6Cb7+6DWpL/7VB/98ecPpYPWLUJdA8Oq4074Z1l8bkCDSS/vYTRgHFSjpOF0P/Q58DtwghPlvAvhKoOeohtfVSS9XSSiuq0Stiff9UIvCRK9EScP7osoyu0Q1s3lFfcbDhXUzjakELaNFdQ3vi7pa8mP21GGHtCSfFJkCn4SoAAtCVFhEgRyhQCDHJyolTyUtJW2RQFpCkBkhJy86+qkRsCWwVauIrhGdMVIJtTB1iyBtmqHBbZx8uVBaxlq5o5Abs63EaISxB0QTG0RaOT0WQwigIr5iHotIy4FsMyRRQaaFGJZDb1h0loB8ym9JQFrSMoNWl4/om0UWaPdwYEDIfjse/tVuAQ==) format('woff2');
+}
+* { box-sizing: border-box; }
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes linkIn {
+  0%, 2% { opacity: 0.15; transform: scale(0.95); }
+  11%, 86% { opacity: 1; transform: scale(1); }
+  94%, 100% { opacity: 0.15; transform: scale(0.95); }
+}
+.lk {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: linkIn 12s ease-out infinite both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rm-show {
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+</style>
+
+<rect x="1" y="1" width="298" height="90" rx="18" fill="#F7FBF1" stroke="#D4E6BC" stroke-width="1.5"/>
+<g class="lk rm-show" style="animation-delay:0.74s">
+  <rect x="18" y="20" width="52" height="52" rx="12" fill="#EFF7E4" stroke="#65A30D" stroke-width="1.2"/>
+  <g transform="translate(32, 34)">
+    <path d="m12 1.608 12 20.784H0Z" fill="#4D7C0F"/>
+  </g>
+  <text x="86" y="42" font-size="16" font-weight="700" fill="#101B09">Projects</text>
+  <text x="86" y="64" font-size="12" font-weight="400" fill="#4E663D">All Repos</text>
+  <rect x="274" y="20" width="8" height="8" rx="2" fill="#65A30D"/>
+</g>
+
+</svg>
